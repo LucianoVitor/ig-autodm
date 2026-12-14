@@ -19,7 +19,8 @@ export function GET(request) {
   const mode = url.searchParams.get("hub.mode");
   const verify = url.searchParams.get("hub.verify_token");
   const challenge = url.searchParams.get("hub.challenge");
-  if (mode === "subscribe" && verify && verify === process.env.VERIFY_TOKEN) {
+  const expected = process.env.VERIFY_TOKEN || "lucianovitordev-autodm";
+  if (mode === "subscribe" && verify === expected) {
     return new Response(challenge, { status: 200 });
   }
   return new Response("ok", { status: 200 });
