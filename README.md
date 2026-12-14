@@ -17,11 +17,12 @@ Edite `lib/keywords.js`, adicione a palavra e os links, faça commit. A Vercel p
 
 | Nome | O que é |
 |---|---|
-| `IG_TOKEN` | Token de acesso do Instagram (gerado no app da Meta) |
-| `IG_USER_ID` | ID da conta do Instagram |
+| `PAGE_TOKEN` | Token da Página "Luciano Vitor Dev" (gerado no Explorador da Graph API) |
+| `PAGE_ID` | ID da Página do Facebook |
+| `IG_USER_ID` | ID da conta profissional do Instagram |
 | `APP_SECRET` | Chave secreta do app da Meta (Instagram) |
 | `VERIFY_TOKEN` | Opcional. Texto de verificação do webhook (padrão: `lucianovitordev-autodm`) |
 
 Webhook: `https://<projeto>.vercel.app/api/webhook`, campos `comments` e `messages`.
 
-O token do Instagram dura 60 dias. Renove no painel do app da Meta antes de vencer.
+O token de Página gerado a partir de um token de usuário de longa duração não expira.
