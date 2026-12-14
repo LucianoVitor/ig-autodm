@@ -1,0 +1,8 @@
+{
+  "name": "ig-autodm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Comentou a palavra-chave, segue o perfil e recebe os links no direct. Feito com a API oficial do Instagram.",
+  "engines": { "node": ">=20" }
+}
